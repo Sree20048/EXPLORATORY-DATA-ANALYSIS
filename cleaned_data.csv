@@ -1,0 +1,7 @@
+id,name,age,city,salary,department
+1,Alice,25.0,Delhi,50000.0,HR
+2,Bob,30.0,Mumbai,60000.0,IT
+3,Charlie,31.6,Chennai,55000.0,IT
+4,David,28.0,Delhi,63000.0,Finance
+5,Eva,35.0,Mumbai,70000.0,HR
+6,Frank,40.0,Unknown,80000.0,IT
